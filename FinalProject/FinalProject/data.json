@@ -1,0 +1,87 @@
+
+[
+    {
+        "id": "aa32jj887hhg55",
+        "name": "True Position",
+        "description": "True position is the theoretically exact location of a feature of size as established by basic dimensions. Since true position (the perfect condition) cannot be produced, it is necessary to specify some allowance for position deviation.",
+        "imageName": "position"
+    },
+    {
+        "id": "bb32jj887hhg77",
+        "name": "Profile of a Surface",
+        "description": "A profile of a surface tolerance is a geomtric tolerance that establishes a three-dimensional tolerance zone that extends along the length and width (or circumference) of the considered feature or features. The tolerance zone is centered along the true profile. The shape of the tolerance zone is the same as the true profile of the toleranced surface.",
+        "imageName": "profile surface"
+    },
+    {
+        "id": "cc32jj887hhg66",
+        "name": "Flatness",
+        "description": "Flatness is the condition of a surface or derived median plane having all of its elements in one plane. ASME Y14.5 defines flatness as a perfect plane. ",
+        "imageName": "flatness"
+    },
+    {
+        "id": "dd32jj887hhg88",
+        "name": "Concentricity",
+        "description": "A concentriticty tolerance is a geometric tolerance that defines the permissible deviation that all median points of a surface of revolution (or correspondingly located elements of two or more radially disposed features) are permitted to vary from a datum axis or center point.",
+        "imageName": "concentricity"
+    },
+    {
+        "id": "ee32jj887hhg99",
+        "name": "Perpendicularity",
+        "description": "A perpendicularity tolerance is a geometric tolerance that limits the amount a surface axis, or center plane is permitted to deviate from being perpendicular to a datum. A perpendicularity tolerance can only constrain rotational degrees of freedom relative to the datum referenced. Even in cases where the datum features may constrain all degrees of freedom, the tolerance zone only orients to the datum reference frame.",
+        "imageName": "perpendicularity"
+    },
+    {
+        "id": "ff32jj887hhg99",
+        "name": "Runout",
+        "description": "A circular runout tolerance is a geometric tolerance that limits the high to low point deviation (runout) of the circular elements of any surface of revolution, or the circular elements of a planar surface that is perpendicular to and intersects the datum axis. The tolerance zone (runout) applies independently at each circular element of the toleranced surface (i.e., at each cross section perpendicular to the datum axis). The tolerance zone applies normal to the surface elements.",
+        "imageName": "runout"
+    },
+    {
+        "id": "gg32jj887hhg99",
+        "name": "Parallelism",
+        "description": "A parallelism tolerance is a geometric tolerance that limits the amount a surface, axis, or center plane is permitted to deviate from parallelism, relative to a datum reference frame. Since parallelism is an orientation tolerance, it does not control the location of the toleranced feature. Even if the datum reference frame is established from three planar datum features, only the rotational degrees of freedom are constrained, not the translational degrees of freedom. In other words, a parallelism tolerance zone can translate relative to the datums, but not rotate.",
+        "imageName": "parallelism"
+    },
+    {
+        "id": "hh32jj887hhg99",
+        "name": "Circularity",
+        "description": "A circularity tolerance is a geometric tolerance that limits the circularity deviation (radial deviation between highest and lowest points) on individual circular elements.",
+        "imageName": "circularity"
+    },
+    {
+        "id": "ii32jj887hhg99",
+        "name": "Straightness",
+        "description": "A straightness tolerance is a geometric tolerance that defines the straightness deviation permitted on individual surface elements or on a derived median line. A straightness tolerance may be applied to line elements of a planar surface or to line elements of a cylindrical surface or the derived median line of a cylinder. A straightness tolerance may not be applied to a width fueature of size dimension.",
+        "imageName": "straightness"
+    },
+    {
+        "id": "jj32jj887hhg99",
+        "name": "Total Runout",
+        "description": "A total runout tolerance is a geometric tolerance that limits the high to low point deviation (runout) of all surface elements of a cylindrical surface, or all surface elements of a planar surface that is perpendicular to and intersects the datum axis. The tolerance zone applies normal to the surface elements.",
+        "imageName": "total runout"
+    },
+    {
+        "id": "kk32jj887hhg99",
+        "name": "Cylindricity",
+        "description": "A cylindricity tolerance is a geometric tolerance that defines the deviation permitted on a cylindrical surface. A cylindricity tolerance applies along the entire cylindrical surface simultaneously.",
+        "imageName": "cylindricity"
+    },
+    {
+        "id": "ll32jj887hhg99",
+        "name": "Symmetry",
+        "description": "A symmetry tolerance is a geomtric tolerance that defines the permissible deviation that median points of all opposed correspondingly located elements of two or more feature surfaces are permitted to vary from a datum axis or center plane.",
+        "imageName": "symmetry"
+    },
+    {
+        "id": "mm32jj887hhg99",
+        "name": "Angularity",
+        "description": "An angularity tolerance is a geomtric tolerance that limits the amount a surface, axis, or center plane is permitted to deviate from a basic angle relative to a datum reference frame. Since angularity is an orientation tolerance, it does not control the location of the toleranced feature. Even if the datum reference frame is established from three planar datum features, only the rotational degrees of freedom are constrained, not the translational degrees of freedom. In other words, the tolerance zone is free to translate relative to the datum features, but not to rotate.",
+        "imageName": "angularity"
+    },
+    {
+        "id": "nn32jj887hhg99",
+        "name": "Profile of a Line",
+        "description": "A profile of a line tolerance is a geometric tolerance that establishes a two-dimensionsal tolerance zone that is normal to the true profile at each line element. The tolerance zone is centered along the true prfoile. The shape of the tolerance zone is the same as the true profile of the toleranced line element.",
+        "imageName": "profile line"
+    }
+]
